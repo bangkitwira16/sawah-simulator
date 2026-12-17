@@ -1,3 +1,5 @@
 target/
 node_modules/
 web/public/main.js
+
+.DS_Store
