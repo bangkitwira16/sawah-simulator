@@ -1,0 +1,1 @@
+{ "compilerOptions": { "target": "ES2022", "strict": true, "outDir": "public" }, "include": ["src"] }

@@ -1,0 +1,12 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Subak Dry Season</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:44rem;margin:2rem auto;padding:0 1rem;background:#eef3e6;color:#1f3326}
+.field{display:grid;grid-template-columns:repeat(8,1fr);gap:4px;margin:.5rem 0 1.5rem;border-top:6px solid #2b6c8f;padding-top:8px}
+.p{aspect-ratio:1;border:2px solid #6b5a35}
+input{width:100%}
+</style>
+<h1>Subak Dry Season</h1>
+<label>Day <output id="day">1</output><input id="slider" type="range" min="0" max="89" value="0"></label>
+<p>Bluer paddies hold more water. Brown paddies are dry.</p>
+<div id="out">Loading run.json</div>
+<script src="main.js"></script>
